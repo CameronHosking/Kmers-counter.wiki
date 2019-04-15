@@ -53,7 +53,7 @@ This will be the same as above except the files will be named "out1.txt", "out2.
 ##
 
     ./KmersCounter -input=human_g1k_v37.fasta -K=8 -outputZeros
-This will do the same as above but will also output sequences that have a frequency of zero.
+This will also output sequences that have a frequency of zero.
 
 ##
 
