@@ -29,7 +29,7 @@ This specifies the output file(s). If the split flag is present then the files w
 The output is tab seperated in which the Kmers are listed alphabetically in column one and their associated frequencies are in column two.
 
 ## Examples
-    ./KmersCounter -K4
+    ./KmersCounter -K=4
 
 This will read a sequence from stdin and output the kmer frequencies to stdout only showing thos kmers that appeared at least once
 
