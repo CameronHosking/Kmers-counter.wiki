@@ -57,7 +57,7 @@ This will will also output sequences that have a frequency of zero.
 
 ##
 
-    ./KmersCounter -input=test.txt -K=3
+    ./KmersCounter -i "test.txt" -K=3
 where test.txt is just `CAGTAGCNGATCAGGTAGCCGATNAGCANTAGGANNNNNNNNNNN`
 produces the output.  
 
